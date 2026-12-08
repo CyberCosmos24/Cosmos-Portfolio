@@ -1,57 +1,325 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <link rel="stylesheet" href="style.css">
-  <link rel="shortcut icon" href="Cosmos.ico">
-  <title>Ajay Kalra | Security Portfolio</title>
-  <meta property="og:title" content="Ajay Kalra Portfolio">
-  <meta property="og:image" content="Cosmos.gif">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://cosmosportfolio.com">
-  <meta property="og:site_name" content="Cosmos Portfolio">
-  <meta property="og:description" content="Cybersecurity student building resilient, user-focused solutions.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ajay Kalra | Cybersecurity Portfolio</title>
+<meta name="description" content="Cybersecurity student focused on detection, log analysis and incident reporting. Looking for a SOC or security analyst internship.">
+<meta property="og:title" content="Ajay Kalra | Cybersecurity Portfolio">
+<meta property="og:description" content="Cybersecurity student focused on detection, log analysis and incident reporting. Looking for a SOC or security analyst internship.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cosmosportfolio.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <header>
-    <div class="navbar">
-      <div class="navbar__brand">Ajay Kalra</div>
-      <ul class="navbar__links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="experience.html">Experience</a></li>
-        <li><a href="project.html">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </div>
-  </header>
+<div class="page fade" style="min-height: 100%; background: var(--bg); color: var(--ink); font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 16px; line-height: 1.6">
 
-  <main class="container">
-    <section class="hero" id="home"><div><div class="hero__badge">Cybersecurity Student</div><h1 class="hero__title">Exploring Cybersecurity, Threat Detection &amp; AI</h1><p class="hero__subtitle">I'm Ajay Kalra, a cybersecurity student with practical experience in security monitoring, vulnerability research, and incident-response reporting. My interests center on understanding cyber threats, strengthening defensive security, and exploring how artificial intelligence can support security operations.</p><div class="hero__actions"><a class="btn btn--primary" href="project.html">View My Projects</a><a class="btn btn--ghost" href="https://www.linkedin.com/in/ajay-kalra-589202236/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></div></div></section>
+<header style="position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line)">
+<nav style="max-width: 1180px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none">
+<span style="width: 36px; height: 36px; border-radius: 8px; background: var(--accent); color: #FFFFFF; display: grid; place-items: center; font-weight: 700; font-size: 15px">AK</span>
+<span style="font-weight: 600; font-size: 17px">Ajay Kalra</span>
+</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px">
+<a href="experience.html" style="padding: 10px 12px; text-decoration: none; color: var(--muted); font-size: 15px">Experience</a>
+<a href="project.html" style="padding: 10px 12px; text-decoration: none; color: var(--muted); font-size: 15px">Projects</a>
+<a href="#education" style="padding: 10px 12px; text-decoration: none; color: var(--muted); font-size: 15px">Education</a>
+<a href="#contact" style="padding: 10px 12px; text-decoration: none; color: var(--muted); font-size: 15px">Contact</a>
+<a href="/resume" style="margin-left: 8px; padding: 9px 16px; border: 1px solid var(--accent); color: var(--accent-ink); border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 15px">Resume</a>
+<button type="button" id="theme-toggle" aria-label="Switch to light theme" style="margin-left: 6px; width: 44px; height: 44px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; display: grid; place-items: center">
+<span class="icon-sun">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+</span>
+<span class="icon-moon">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>
+</span>
+</button>
+</div>
+</nav>
+</header>
 
-    <section id="about"><div class="section__eyebrow">About</div><h2 class="section__title">Security, reliability, and clear storytelling.</h2><p class="section__lead">I'm particularly interested in how cyber threats are discovered, investigated, and addressed. My experience with security monitoring, vulnerability research, and technical projects has strengthened my interest in defensive cybersecurity and the challenges security teams face.</p><p class="section__lead section__paragraph">Beyond cybersecurity, I enjoy exploring emerging technologies, particularly artificial intelligence and its potential applications in threat detection, security research, and incident response. I also value the ability to communicate technical findings clearly and turn complex information into practical insights.</p></section><section id="highlights"><div class="section__eyebrow">Highlights</div><h2 class="section__title">Experience and achievements</h2><div class="grid"><article class="card"><h3>Cybersecurity Experience — Veilock LLC</h3><p>Gained hands-on experience with Wazuh SIEM monitoring, security log analysis, vulnerability research, and incident-response reporting. Reviewed detection rules and proposed improvements to security monitoring and documentation.</p></article><article class="card"><h3>Technical Projects & Security Research</h3><p>Developed and explored technical projects involving Python security utilities, security log analysis, and defensive security concepts. These projects reflect my interest in understanding security challenges through practical investigation and hands-on learning.</p></article><article class="card"><h3>Data Analysis & Communication</h3><p>Completed the Extern Data Storytelling Sprint in collaboration with PwC, analyzing student performance data and presenting findings through interactive visualizations. Applied structured storytelling techniques to communicate insights clearly.</p></article><article class="card"><h3>SkillsUSA Cybersecurity & Leadership Recognition</h3><p>Earned first place in SkillsUSA District 2 Cybersecurity and received SkillsUSA Member of the Year recognition at DCIS Aston Campus, reflecting achievements in technical skills and leadership.</p></article></div></section><section id="skills"><div class="section__eyebrow">Skills</div><h2 class="section__title">Tools and knowledge</h2><div class="grid"><div class="card"><h3>Cybersecurity</h3><div class="pills"><span class="pill">Wazuh SIEM</span><span class="pill">Security Monitoring</span><span class="pill">Log Analysis</span><span class="pill">Vulnerability Research</span><span class="pill">Incident-Response Reporting</span><span class="pill">Detection-Rule Review</span></div></div><div class="card"><h3>Systems & Infrastructure</h3><div class="pills"><span class="pill">Linux (Ubuntu)</span><span class="pill">Windows Server</span><span class="pill">Networking</span><span class="pill">Cloudflare</span><span class="pill">AWS</span><span class="pill">Microsoft 365</span></div></div><div class="card"><h3>AI & Research — Developing Knowledge</h3><div class="pills"><span class="pill">LLM Fundamentals</span><span class="pill">AI-Assisted Research</span><span class="pill">Prompt Engineering</span><span class="pill">AI Output Verification</span></div></div><div class="card"><h3>Data & Communication</h3><div class="pills"><span class="pill">Excel</span><span class="pill">Flourish</span><span class="pill">Data Visualization</span><span class="pill">SCQA Framework</span><span class="pill">Technical Documentation</span></div></div></div></section>
+<main id="top" style="max-width: 1180px; margin: 0 auto; padding: 0 24px">
 
-    <section id="projects"><div class="section__eyebrow">Featured work</div><h2 class="section__title">Projects and Case Studies</h2><p class="section__lead">A selection of technical projects exploring cybersecurity, security tooling, and AI-assisted security analysis.</p><div class="grid" style="margin-top:24px"><article class="card project-card"><h3>Drexel CCI Security Toolkit</h3><p>A Python-based cybersecurity toolkit developed during the Drexel Digital Development Camp, featuring port scanning, IP lookups, password and hash analysis, and HTTP utilities.</p><div class="pills"><span class="pill">Python</span><span class="pill">Networking</span><span class="pill">Security Utilities</span></div><div class="links" style="margin-top:14px"><a class="btn btn--ghost" href="drexel.html">View Project</a><a class="btn btn--primary" href="https://github.com/CyberCosmos24/Drexel-CCI-Project" target="_blank" rel="noopener noreferrer">View on GitHub</a></div></article><article class="card project-card"><h3>LLM Security Log Assistant</h3><p>A project exploring local language-model-assisted analysis of Cloudflare and Wazuh security logs, with an emphasis on event interpretation, triage, and readable security summaries.</p><div class="pills"><span class="pill">Python</span><span class="pill">LLM</span><span class="pill">Cloudflare</span><span class="pill">Wazuh</span></div><div class="links" style="margin-top:14px"><a class="btn btn--ghost" href="llm-assistant.html">View Project</a><a class="btn btn--primary" href="https://github.com/CyberCosmos24/llm-assistant" target="_blank" rel="noopener noreferrer">View on GitHub</a></div></article></div></section>
+<section style="padding: 72px 0 64px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 min(520px, 100%); min-width: 0">
+<p style="margin: 0 0 18px; font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: var(--accent-ink)">Cybersecurity student · Delaware County, PA</p>
+<h1 style="margin: 0 0 20px; font-size: clamp(36px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.02em; font-weight: 700; text-wrap: balance">Ajay Kalra</h1>
+<p style="margin: 0 0 14px; font-size: clamp(20px, 2.2vw, 26px); line-height: 1.35; font-weight: 500; max-width: 30ch; text-wrap: balance">Security analyst in training, focused on detection, log analysis and clear incident reporting.</p>
+<p style="margin: 0 0 32px; color: var(--muted); max-width: 60ch">I've monitored Wazuh SIEM alerts and written incident-response reports at Veilock, and I'm building a tool that uses a local LLM to triage Cloudflare and Wazuh logs. I'm looking for a SOC or security analyst internship.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="/resume" style="padding: 13px 20px; background: var(--accent); color: #FFFFFF; border-radius: 8px; text-decoration: none; font-weight: 600">Download resume</a>
+<a href="#projects" style="padding: 13px 20px; border: 1px solid var(--line); border-radius: 8px; text-decoration: none; font-weight: 600">See projects</a>
+<a href="https://www.linkedin.com/in/ajay-kalra-589202236/" style="padding: 13px 20px; border: 1px solid var(--line); border-radius: 8px; text-decoration: none; font-weight: 600">LinkedIn</a>
+</div>
+</div>
 
-    <section id="education"><div class="section__eyebrow">Education</div><h2 class="section__title">Academic background</h2><div class="timeline"><article class="card"><h3>Delaware County Community College</h3><p class="meta">September 2023–Present</p><p>Associate in Applied Science (A.A.S.) — Information Technology, Cyber Security (in progress)</p><a href="https://www.dccc.edu/program/information-technology-cyber-security-associate-in-applied-science-cybs/" target="_blank" rel="noopener noreferrer">View Degree Program</a></article><article class="card"><h3>Delaware County Technical High Schools (DCTS)</h3><p class="meta">September 2021–June 2023</p><p>Computer Networking &amp; Digital Forensics Certificate</p><p>Technical training in networking, cybersecurity, digital forensics, and IT support.</p><a href="https://www.dciu.org/dcts" target="_blank" rel="noopener noreferrer">DCTS website</a></article><article class="card"><h3>Garnet Valley High School</h3><p class="meta">September 2018–June 2022</p><p>High School Diploma</p></article></div><h3 class="subheading">Professional Development</h3><div class="grid"><div class="card"><h3>Claude 101</h3><p>Anthropic · Certificate of Completion · June 2026</p><a href="https://verify.skilljar.com/c/qjp5b5wm2yx7" target="_blank" rel="noopener noreferrer">Verify Credential</a></div><div class="card"><h3>AI Fluency: Framework &amp; Foundations</h3><p>Anthropic · Certificate of Completion · 2026</p><a href="https://verify.skilljar.com/c/yp3pe29ti24h" target="_blank" rel="noopener noreferrer">Verify Credential</a></div></div><h3 class="subheading">Awards &amp; Recognition</h3><div class="card"><ul class="detail-list"><li>SkillsUSA District 2 Cybersecurity — First Place</li><li>SkillsUSA Member of the Year — DCIS Aston Campus</li></ul></div></section>
+<aside aria-label="Profile summary" style="flex: 1 1 min(380px, 100%); min-width: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); overflow: hidden">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 20px; border-bottom: 1px solid var(--line); font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted)">
+<span>analyst_profile</span>
+<span style="display: flex; align-items: center; gap: 8px; color: var(--ok-ink)"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--ok)"></span>Open to internships</span>
+</div>
+<div style="padding: 20px; display: flex; gap: 18px; align-items: center; border-bottom: 1px solid var(--line)">
+<div role="img" aria-label="Photo placeholder" style="width: 72px; height: 72px; flex: none; border-radius: 50%; background: var(--screen); border: 1px solid var(--line); overflow: hidden; display: flex; align-items: flex-end; justify-content: center; color: var(--muted)"><svg width="56" height="60" viewBox="0 0 56 60" fill="currentColor" aria-hidden="true" style="opacity: .55"><circle cx="28" cy="20" r="12"></circle><path d="M4 60c0-14 10.7-24 24-24s24 10 24 24z"></path></svg></div>
+<div style="min-width: 0">
+<div style="font-weight: 600; font-size: 18px">Ajay Kalra</div>
+<div style="color: var(--muted); font-size: 15px">A.A.S. Cyber Security, DCCC</div>
+</div>
+</div>
+<dl style="margin: 0; padding: 8px 20px 18px; display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: 20px; font-size: 15px">
 
-    <section id="contact">
-      <div class="section__eyebrow">Contact</div>
-      <h2 class="section__title">Let’s connect</h2>
-      <p class="section__lead">Interested in security collaborations, internships, or research? I’m always excited to learn from new teams and tackle meaningful problems.</p>
-      <div class="hero__actions" style="margin-top: 18px;">
-        <a class="btn btn--primary" href="mailto:ajay@cosmosportfolio.com">Email me</a>
-        <a class="btn btn--ghost" href="https://github.com/CyberCosmos24" target="_blank">GitHub</a>
-        <a class="btn btn--ghost" href="https://www.linkedin.com/in/ajay-kalra-589202236/" target="_blank">LinkedIn</a>
-      </div>
-    </section>
-  </main>
+<dt style="padding: 10px 0; border-bottom: 1px solid var(--line); font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted)">focus</dt>
+<dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid var(--line)">Detection, alert triage, incident reporting</dd>
 
-  <footer class="footer">
-    <div class="container">
-      Designed and built by Ajay Kalra
-    </div>
-  </footer>
+<dt style="padding: 10px 0; border-bottom: 1px solid var(--line); font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted)">siem</dt>
+<dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid var(--line)">Wazuh</dd>
+
+<dt style="padding: 10px 0; border-bottom: 1px solid var(--line); font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted)">tools</dt>
+<dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid var(--line)">Cloudflare, Python, Linux, AWS</dd>
+
+<dt style="padding: 10px 0; border-bottom: 1px solid var(--line); font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted)">studying</dt>
+<dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid var(--line)">CompTIA Security+</dd>
+
+<dt style="padding: 10px 0; border-bottom: 1px solid var(--line); font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted)">available</dt>
+<dd style="margin: 0; padding: 10px 0; border-bottom: 1px solid var(--line)">August 2026</dd>
+
+</dl>
+</aside>
+</section>
+
+<section id="experience" style="padding: 56px 0; border-top: 1px solid var(--line)">
+<h2 style="margin: 0 0 8px; font-size: 32px; line-height: 1.1; letter-spacing: -0.02em">Experience</h2>
+<p style="margin: 0 0 32px; color: var(--muted); max-width: 60ch">Hands-on defensive security work, plus a data storytelling program with PwC.</p>
+<div style="display: flex; flex-direction: column">
+<article style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 28px 0; border-top: 1px solid var(--line)">
+<div style="flex: 0 0 200px; font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: var(--muted)">Jul 2023 – Mar 2024<br>Remote</div>
+<div style="flex: 1 1 min(480px, 100%); min-width: 0">
+<h3 style="margin: 0 0 2px; font-size: 21px">Volunteer (Internship)</h3>
+<p style="margin: 0 0 14px; color: var(--accent-ink); font-weight: 500">Veilock LLC, formerly AstroVPN</p>
+<ul style="margin: 0 0 16px; padding-left: 20px; color: var(--muted)">
+<li>Monitored Wazuh SIEM alerts and reviewed security logs for suspicious activity.</li>
+<li>Proposed alert-tuning changes to detection rules for team review.</li>
+<li>Researched findings from the team's vulnerability scans.</li>
+<li>Wrote incident-response reports and technical documentation.</li>
+</ul>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted)">Wazuh SIEM</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted)">Log analysis</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted)">Vulnerability research</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted)">IR reporting</span>
+</div>
+<a href="astrovpn.html" style="align-self: flex-start; margin-top: 14px; display: inline-block; color: var(--accent-ink); text-decoration: none; font-weight: 600">View Experience →</a>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 28px 0; border-top: 1px solid var(--line)">
+<div style="flex: 0 0 200px; font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: var(--muted)">Jul – Aug 2026<br>Remote</div>
+<div style="flex: 1 1 min(480px, 100%); min-width: 0">
+<h3 style="margin: 0 0 2px; font-size: 21px">Data Storytelling Sprint</h3>
+<p style="margin: 0 0 14px; color: var(--accent-ink); font-weight: 500">Extern, in collaboration with PwC</p>
+<ul style="margin: 0 0 16px; padding-left: 20px; color: var(--muted)">
+<li>Cleaned and analyzed about 1,850 student-performance records in Excel.</li>
+<li>Built interactive charts in Flourish and presented findings live using the SCQA framework.</li>
+</ul>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted)">Excel</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted)">Flourish</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted)">SCQA</span>
+</div>
+<a href="extern.html" style="align-self: flex-start; margin-top: 14px; display: inline-block; color: var(--accent-ink); text-decoration: none; font-weight: 600">View Experience →</a>
+</div>
+</article>
+</div>
+</section>
+
+<section id="projects" style="padding: 56px 0; border-top: 1px solid var(--line)">
+<h2 style="margin: 0 0 8px; font-size: 32px; line-height: 1.1; letter-spacing: -0.02em">Projects</h2>
+<p style="margin: 0 0 32px; color: var(--muted); max-width: 60ch">Tools I've built to practice the work a SOC does every day.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<article style="flex: 1 1 100%; min-width: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); overflow: hidden; display: flex; flex-direction: column">
+
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted)"><span>Featured project</span><span>Python · LLaMA 3.1 · Wazuh · Cloudflare</span></div>
+<h3 style="margin: 0; font-size: 22px">LLM Security Log Assistant</h3>
+<p style="margin: 0; color: var(--muted)">A Python CLI that pulls Cloudflare and Wazuh alerts into one JSONL format, then uses a local LLaMA 3.1 model to classify events, summarize threats and suggest next steps, like a junior SOC analyst's first pass.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: auto; padding-top: 8px">
+<a href="llm-assistant.html" style="padding: 11px 18px; background: var(--accent); color: #FFFFFF; border-radius: 8px; text-decoration: none; font-weight: 600">View Project</a>
+<a href="https://github.com/CyberCosmos24/llm-assistant" style="padding: 11px 18px; border: 1px solid var(--line); border-radius: 8px; text-decoration: none; font-weight: 600">View on GitHub</a>
+</div>
+</div>
+</article>
+<article style="flex: 1 1 100%; min-width: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 24px; display: flex; flex-direction: column; gap: 12px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted)">Aug 2026–present · Cloudflare Zero Trust</div>
+<h3 style="margin: 0; font-size: 22px">Zero Trust Personal Dashboard</h3>
+<p style="margin: 0; color: var(--muted)">My self-hosted personal dashboard is only reachable through Cloudflare Zero Trust: a visitor needs an approved identity and an enrolled device before the app loads.</p>
+<ul style="margin: 0; padding-left: 20px; color: var(--muted)">
+<li>Put the dashboard behind a Cloudflare Access application that allows only named users who sign in with a one-time PIN.</li>
+<li>Required a device posture check, so access only works from devices enrolled in WARP and routed through Gateway.</li>
+<li>Enrolled my laptop and phones in WARP.</li>
+<li>Wrote Gateway DNS, HTTP and network policies that block malware, phishing and other threat categories on enrolled devices.</li>
+</ul>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted)">Access</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted)">Gateway</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted)">WARP</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted)">Device posture</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: auto; padding-top: 8px">
+<a href="zero-trust.html" style="padding: 11px 18px; background: var(--accent); color: #FFFFFF; border-radius: 8px; text-decoration: none; font-weight: 600">View Project</a>
+</div>
+</article>
+</div>
+</section>
+
+<section id="skills" style="padding: 56px 0; border-top: 1px solid var(--line)">
+<h2 style="margin: 0 0 28px; font-size: 32px; line-height: 1.1; letter-spacing: -0.02em">Skills</h2>
+<div style="display: flex; flex-direction: column">
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 18px 0; border-top: 1px solid var(--line)">
+<div style="flex: 0 0 200px; font-weight: 600; padding-top: 5px">Security Operations</div>
+<div style="flex: 1 1 min(480px, 100%); min-width: 0; display: flex; flex-wrap: wrap; gap: 8px">
+<span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Wazuh SIEM</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Alert Triage</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Log Analysis</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Detection Rule Tuning</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Vulnerability Research</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Incident Response Reporting</span>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 18px 0; border-top: 1px solid var(--line)">
+<div style="flex: 0 0 200px; font-weight: 600; padding-top: 5px">Zero Trust &amp; Identity</div>
+<div style="flex: 1 1 min(480px, 100%); min-width: 0; display: flex; flex-wrap: wrap; gap: 8px">
+<span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Cloudflare Access</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Cloudflare Gateway</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Cloudflare WARP</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Device Posture</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">AWS IAM</span>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 18px 0; border-top: 1px solid var(--line)">
+<div style="flex: 0 0 200px; font-weight: 600; padding-top: 5px">Application Security</div>
+<div style="flex: 1 1 min(480px, 100%); min-width: 0; display: flex; flex-wrap: wrap; gap: 8px">
+<span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Cloudflare WAF Custom Rules</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Managed Challenges</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">ASN Blocking</span>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 18px 0; border-top: 1px solid var(--line)">
+<div style="flex: 0 0 200px; font-weight: 600; padding-top: 5px">Cloud Compute &amp; Storage</div>
+<div style="flex: 1 1 min(480px, 100%); min-width: 0; display: flex; flex-wrap: wrap; gap: 8px">
+<span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Cloudflare Workers</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Cloudflare Pages</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Cloudflare D1</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Cloudflare R2</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">AWS S3</span>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 18px 0; border-top: 1px solid var(--line)">
+<div style="flex: 0 0 200px; font-weight: 600; padding-top: 5px">Networking</div>
+<div style="flex: 1 1 min(480px, 100%); min-width: 0; display: flex; flex-wrap: wrap; gap: 8px">
+<span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Routing</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Switching</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">VLANs</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">DNS</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">DHCP</span>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 18px 0; border-top: 1px solid var(--line)">
+<div style="flex: 0 0 200px; font-weight: 600; padding-top: 5px">Systems &amp; Productivity</div>
+<div style="flex: 1 1 min(480px, 100%); min-width: 0; display: flex; flex-wrap: wrap; gap: 8px">
+<span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Ubuntu Linux</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Windows 10/11</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Windows Server 2016/2019</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Microsoft 365</span>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 18px 0; border-top: 1px solid var(--line)">
+<div style="flex: 0 0 200px; font-weight: 600; padding-top: 5px">Python &amp; AI</div>
+<div style="flex: 1 1 min(480px, 100%); min-width: 0; display: flex; flex-wrap: wrap; gap: 8px">
+<span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Python</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Prompt Engineering</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">AI Output Evaluation</span>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 18px 0; border-top: 1px solid var(--line)">
+<div style="flex: 0 0 200px; font-weight: 600; padding-top: 5px">Communication</div>
+<div style="flex: 1 1 min(480px, 100%); min-width: 0; display: flex; flex-wrap: wrap; gap: 8px">
+<span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Technical Documentation</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Data Visualization</span><span style="padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font-size: 15px">Presenting Findings</span>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="education" style="padding: 56px 0; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 40px">
+<div style="flex: 1 1 min(460px, 100%); min-width: 0">
+<h2 style="margin: 0 0 28px; font-size: 32px; line-height: 1.1; letter-spacing: -0.02em">Education</h2>
+<div style="padding: 18px 0; border-top: 1px solid var(--line)">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: var(--muted)">Sep 2023 – Jul 2027 (expected)</div>
+<h3 style="margin: 4px 0 2px; font-size: 19px">Delaware County Community College</h3>
+<p style="margin: 0; color: var(--muted)">A.A.S., Information Technology: Cyber Security</p>
+</div>
+<div style="padding: 18px 0; border-top: 1px solid var(--line)">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: var(--muted)">Sep 2021 – Jun 2023</div>
+<h3 style="margin: 4px 0 2px; font-size: 19px">Delaware County Technical High School</h3>
+<p style="margin: 0; color: var(--muted)">Computer Networking &amp; Digital Forensics certificate</p>
+</div>
+</div>
+<div style="flex: 1 1 min(460px, 100%); min-width: 0">
+<h2 style="margin: 0 0 28px; font-size: 32px; line-height: 1.1; letter-spacing: -0.02em">Certifications &amp; awards</h2>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 18px 0; border-top: 1px solid var(--line)">
+<div style="min-width: 0"><div style="font-weight: 600">CompTIA Security+</div><div style="color: var(--muted); font-size: 15px">CompTIA, preparing for the exam</div></div>
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: var(--muted); white-space: nowrap">In progress</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 18px 0; border-top: 1px solid var(--line)">
+<div style="min-width: 0"><div style="font-weight: 600">SkillsUSA District 2 Cybersecurity, 1st place</div><div style="color: var(--muted); font-size: 15px">SkillsUSA</div></div>
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: var(--muted); white-space: nowrap">2022–2023</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 18px 0; border-top: 1px solid var(--line)">
+<div style="min-width: 0"><div style="font-weight: 600">SkillsUSA Member of the Year</div><div style="color: var(--muted); font-size: 15px">Delaware County Technical High Schools, Aston</div></div>
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: var(--muted); white-space: nowrap">2022–2023</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 18px 0; border-top: 1px solid var(--line)">
+<div style="min-width: 0"><div style="font-weight: 600">OSHA 10-Hour General Industry</div><div style="color: var(--muted); font-size: 15px">Delaware County Intermediate Unit · Credential ID 14-702237662</div></div>
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: var(--muted); white-space: nowrap">Oct 2021</div>
+</div>
+
+<div style="padding: 18px 0 6px; border-top: 1px solid var(--line)">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; margin-bottom: 10px">
+<div style="min-width: 0"><div style="font-weight: 600">Claude Academy</div><div style="color: var(--muted); font-size: 15px">Anthropic, course completion badges</div></div>
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: var(--muted); white-space: nowrap">4 courses</div>
+</div>
+<ul style="list-style: none; margin: 0; padding: 0 0 0 16px; border-left: 2px solid var(--accent)">
+
+<li style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; padding: 8px 0">
+<span style="min-width: 0; font-size: 15px">Claude Platform 101</span>
+<span style="display: flex; gap: 14px; align-items: baseline; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted); white-space: nowrap">Dec 2026<a href="https://academy.claude.com/verify/b40e1cdd7da36c44a443f5583b956545" style="color: var(--accent-ink); text-decoration: none">Verify</a></span>
+</li>
+
+<li style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; padding: 8px 0">
+<span style="min-width: 0; font-size: 15px">Claude Code 101</span>
+<span style="display: flex; gap: 14px; align-items: baseline; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted); white-space: nowrap">Nov 2026<a href="https://academy.claude.com/verify/8863e539546401e12ce04e93fba46a49" style="color: var(--accent-ink); text-decoration: none">Verify</a></span>
+</li>
+
+<li style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; padding: 8px 0">
+<span style="min-width: 0; font-size: 15px">Claude 101</span>
+<span style="display: flex; gap: 14px; align-items: baseline; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted); white-space: nowrap">Jun 2026<a href="https://academy.claude.com/verify/b99d3b11c6f0f0b0d1fa4bfd3d74ac46" style="color: var(--accent-ink); text-decoration: none">Verify</a></span>
+</li>
+
+<li style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; padding: 8px 0">
+<span style="min-width: 0; font-size: 15px">AI Fluency: Framework &amp; Foundations</span>
+<span style="display: flex; gap: 14px; align-items: baseline; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted); white-space: nowrap">Jun 2026<a href="https://academy.claude.com/verify/f9d6505715252294b06e9f9b324197dc" style="color: var(--accent-ink); text-decoration: none">Verify</a></span>
+</li>
+
+</ul>
+</div>
+</div>
+</section>
+
+<section id="contact" style="margin: 24px 0 64px; padding: 40px; border-radius: 14px; background: var(--band); color: #FFFFFF; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
+<div style="flex: 1 1 min(420px, 100%); min-width: 0">
+<h2 style="margin: 0 0 8px; font-size: 32px; line-height: 1.1; letter-spacing: -0.02em">Hiring for a SOC or security analyst intern?</h2>
+<p style="margin: 0; color: #D6E4FF">I can start <span style="color: #FFFFFF">August 2026</span>, remote or around Philadelphia. ajay@cosmosportfolio.com</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="mailto:ajay@cosmosportfolio.com" style="padding: 13px 20px; background: #FFFFFF; color: #0B1B3F; border-radius: 8px; text-decoration: none; font-weight: 600">Email me</a>
+<a href="/resume" style="padding: 13px 20px; border: 1px solid rgba(255,255,255,.5); color: #FFFFFF; border-radius: 8px; text-decoration: none; font-weight: 600">Download resume</a>
+</div>
+</section>
+</main>
+
+<footer style="border-top: 1px solid var(--line)">
+<div style="max-width: 1180px; margin: 0 auto; padding: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: var(--muted)">
+<span>© 2026 Ajay Kalra</span>
+<span style="display: flex; gap: 20px"><a href="mailto:ajay@cosmosportfolio.com">Email</a><a href="https://github.com/CyberCosmos24">GitHub</a><a href="https://www.linkedin.com/in/ajay-kalra-589202236/">LinkedIn</a></span>
+</div>
+</footer>
+</div>
+<script src="theme.js"></script>
 </body>
 </html>
