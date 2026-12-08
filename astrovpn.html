@@ -1,38 +1,72 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <link rel="stylesheet" href="style.css">
-  <link rel="shortcut icon" href="Cosmos.ico">
-  <title>Veilock (formerly AstroVPN) | Ajay Kalra</title>
-  <meta property="og:title" content="Veilock LLC Experience"/>
-  <meta property="og:image" content="Cosmos.gif"/>
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://cosmosportfolio.com/astrovpn">
-  <meta property="og:site_name" content="Cosmos Portfolio">
-  <meta property="og:description" content="Security engineering support for Veilock (formerly AstroVPN).">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veilock LLC | Ajay Kalra</title>
+<meta name="description" content="Volunteer internship at Veilock LLC, formerly AstroVPN.">
+<meta property="og:title" content="Veilock LLC | Ajay Kalra">
+<meta property="og:description" content="Volunteer internship at Veilock LLC, formerly AstroVPN.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cosmosportfolio.com/astrovpn.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <header>
-    <div class="navbar">
-      <div class="navbar__brand">Ajay Kalra</div>
-      <ul class="navbar__links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="experience.html">Experience</a></li>
-        <li><a href="project.html">Projects</a></li>
-        <li><a href="index.html#contact">Contact</a></li>
-      </ul>
-    </div>
-  </header>
-
-  <main class="container"><section><div class="section__eyebrow">Professional Experience</div><h1 class="section__title">Veilock LLC (formerly AstroVPN)</h1><p class="section__lead">Volunteer (Internship) · Remote</p></section><section class="split"><article class="card"><h3>Overview</h3><p>Hands-on experience supporting defensive security monitoring, vulnerability research, and incident-response reporting.</p><h3 class="subheading">Key Responsibilities</h3><ul class="detail-list"><li>Monitored Wazuh SIEM alerts and reviewed security logs for suspicious activity.</li><li>Reviewed detection rules and proposed alert-tuning improvements for team review; changes were not deployed by me.</li><li>Reviewed vulnerability scan results and researched relevant security findings; I did not personally conduct the scans.</li><li>Prepared incident-response reports and technical documentation.</li></ul></article><article class="card"><h3>Contributions</h3><p>Supported security event interpretation, threat research, and clear reporting of findings and recommended monitoring improvements.</p><h3 class="subheading">Tools &amp; Technologies</h3><div class="pills"><span class="pill">Wazuh SIEM</span><span class="pill">Security Log Analysis</span><span class="pill">Vulnerability Research</span><span class="pill">Incident-Response Reporting</span></div><h3 class="subheading">Professional Development</h3><p>Developed practical experience in defensive security monitoring and technical communication.</p><div class="links" style="margin-top:18px"><a class="btn btn--ghost" href="experience.html">Back to Experience</a></div></article></section></main>
-
-  <footer class="footer">
-    <div class="container">
-      Designed and built by Ajay Kalra 
-    </div>
-  </footer>
+<div class="page fade" style="min-height: 100%; background: var(--bg); color: var(--ink); font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 16px; line-height: 1.6">
+<header style="position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line)">
+<nav style="max-width: 1180px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none">
+<span style="width: 36px; height: 36px; border-radius: 8px; background: var(--accent); color: #FFFFFF; display: grid; place-items: center; font-weight: 700; font-size: 15px">AK</span>
+<span style="font-weight: 600; font-size: 17px">Ajay Kalra</span>
+</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px">
+<a href="index.html" style="padding: 10px 12px; text-decoration: none; color: var(--muted); font-size: 15px">Home</a>
+<a href="experience.html" aria-current="page" style="padding: 10px 12px; text-decoration: none; color: var(--ink); font-size: 15px; box-shadow: inset 0 -2px 0 var(--accent)">Experience</a>
+<a href="project.html" style="padding: 10px 12px; text-decoration: none; color: var(--muted); font-size: 15px">Projects</a>
+<a href="index.html#contact" style="padding: 10px 12px; text-decoration: none; color: var(--muted); font-size: 15px">Contact</a>
+<a href="/resume" style="margin-left: 8px; padding: 9px 16px; border: 1px solid var(--accent); color: var(--accent-ink); border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 15px">Resume</a>
+<button type="button" id="theme-toggle" aria-label="Switch to light theme" style="margin-left: 6px; width: 44px; height: 44px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; display: grid; place-items: center">
+<span class="icon-sun">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+</span>
+<span class="icon-moon">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>
+</span>
+</button>
+</div>
+</nav>
+</header>
+<main id="top" style="max-width: 1180px; margin: 0 auto; padding: 0 24px 64px">
+<section style="padding: 40px 0 40px">
+<a href="experience.html" style="display: inline-flex; align-items: center; gap: 6px; padding: 10px 0; text-decoration: none; color: var(--accent-ink); font-weight: 500; font-size: 15px">← Experience</a>
+<h1 style="margin: 16px 0 12px; font-size: clamp(34px, 4.4vw, 48px); line-height: 1.05; letter-spacing: -0.02em; text-wrap: balance">Veilock LLC</h1>
+<p style="margin: 0 0 14px; font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: var(--muted)">Volunteer (Internship) · formerly AstroVPN · Remote · Jul 2023 – Mar 2024</p><p style="margin: 0; color: var(--muted); max-width: 62ch; font-size: 18px">Hands-on experience supporting defensive security monitoring, vulnerability research and incident-response reporting.</p>
+</section><section><div style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 28px 0; border-top: 1px solid var(--line)">
+<h2 style="flex: 0 0 220px; margin: 0; font-size: 19px; line-height: 1.3">What I did</h2>
+<div style="flex: 1 1 min(520px, 100%); min-width: 0; display: flex; flex-direction: column; gap: 14px"><ul style="margin: 0; padding-left: 20px; color: var(--muted); display: flex; flex-direction: column; gap: 8px"><li>Monitored Wazuh SIEM alerts and reviewed security logs for suspicious activity.</li><li>Reviewed detection rules and proposed alert-tuning changes for team review.</li><li>Researched findings from the team's vulnerability scans.</li><li>Wrote incident-response reports and technical documentation.</li></ul></div>
+</div><div style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 28px 0; border-top: 1px solid var(--line)">
+<h2 style="flex: 0 0 220px; margin: 0; font-size: 19px; line-height: 1.3">Contributions</h2>
+<div style="flex: 1 1 min(520px, 100%); min-width: 0; display: flex; flex-direction: column; gap: 14px"><p style="margin: 0; color: var(--muted)">Supported security event interpretation and threat research, and reported findings with recommended monitoring improvements.</p></div>
+</div><div style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 28px 0; border-top: 1px solid var(--line)">
+<h2 style="flex: 0 0 220px; margin: 0; font-size: 19px; line-height: 1.3">Tools</h2>
+<div style="flex: 1 1 min(520px, 100%); min-width: 0; display: flex; flex-direction: column; gap: 14px"><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted)">Wazuh SIEM</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted)">Security log analysis</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted)">Vulnerability research</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted)">Incident-response reporting</span></div></div>
+</div><div style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 28px 0; border-top: 1px solid var(--line)">
+<h2 style="flex: 0 0 220px; margin: 0; font-size: 19px; line-height: 1.3">What I gained</h2>
+<div style="flex: 1 1 min(520px, 100%); min-width: 0; display: flex; flex-direction: column; gap: 14px"><p style="margin: 0; color: var(--muted)">Practical experience in defensive security monitoring and in communicating technical findings clearly.</p></div>
+</div></section>
+</main>
+<footer style="border-top: 1px solid var(--line)">
+<div style="max-width: 1180px; margin: 0 auto; padding: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: var(--muted)">
+<span>© 2026 Ajay Kalra</span>
+<span style="display: flex; gap: 20px"><a href="mailto:ajay@cosmosportfolio.com">Email</a><a href="https://github.com/CyberCosmos24">GitHub</a><a href="https://www.linkedin.com/in/ajay-kalra-589202236/">LinkedIn</a></span>
+</div>
+</footer>
+</div>
+<script src="theme.js"></script>
 </body>
 </html>
