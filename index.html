@@ -151,10 +151,10 @@
 <h3 style="margin: 0; font-size: 22px">Zero Trust Personal Dashboard</h3>
 <p style="margin: 0; color: var(--muted)">My self-hosted personal dashboard is only reachable through Cloudflare Zero Trust: a visitor needs an approved identity and an enrolled device before the app loads.</p>
 <ul style="margin: 0; padding-left: 20px; color: var(--muted)">
-<li>Put the dashboard behind a Cloudflare Access application that allows only named users who sign in with a one-time PIN.</li>
+<li>Put the dashboard behind a Cloudflare Access application with one Allow policy: named email addresses only, signed in with a one-time PIN, with a 24-hour session.</li>
 <li>Required a device posture check, so access only works from devices enrolled in WARP and routed through Gateway.</li>
 <li>Enrolled my laptop and phones in WARP.</li>
-<li>Wrote Gateway DNS, HTTP and network policies that block malware, phishing and other threat categories on enrolled devices.</li>
+<li>Wrote Gateway DNS and HTTP policies that block malware, phishing and other security threats, plus a network policy that blocks selected destination countries.</li>
 </ul>
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
 <span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted)">Access</span>
