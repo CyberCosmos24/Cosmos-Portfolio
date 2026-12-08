@@ -149,18 +149,16 @@
 <article style="flex: 1 1 100%; min-width: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 24px; display: flex; flex-direction: column; gap: 12px">
 <div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted)">Cloudflare Zero Trust</div>
 <h3 style="margin: 0; font-size: 22px">Zero Trust Personal Dashboard</h3>
-<p style="margin: 0; color: var(--muted)">My self-hosted personal dashboard is only reachable through Cloudflare Zero Trust: a visitor needs an approved identity and an enrolled device before the app loads.</p>
+<p style="margin: 0; color: var(--muted)">My self-hosted personal dashboard is only reachable through Cloudflare Zero Trust. Access is limited to approved users on verified devices.</p>
 <ul style="margin: 0; padding-left: 20px; color: var(--muted)">
-<li>Put the dashboard behind a Cloudflare Access application with one Allow policy: named email addresses only, signed in with a one-time PIN, with a 24-hour session.</li>
-<li>Required a device posture check, so access only works from devices enrolled in WARP and routed through Gateway.</li>
-<li>Enrolled my laptop and phones in WARP.</li>
-<li>Wrote Gateway DNS and HTTP policies that block malware, phishing and other security threats, plus a network policy that blocks selected destination countries.</li>
+<li>Put the dashboard behind Cloudflare Access so only approved users on verified devices can reach it.</li>
+<li>Enrolled my own devices with the Cloudflare WARP client.</li>
+<li>Used Cloudflare Gateway to filter traffic from enrolled devices and block known threats.</li>
 </ul>
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
 <span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted)">Access</span>
 <span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted)">Gateway</span>
 <span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted)">WARP</span>
-<span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted)">Device posture</span>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: auto; padding-top: 8px">
 <a href="zero-trust.html" style="padding: 11px 18px; background: var(--accent); color: #FFFFFF; border-radius: 8px; text-decoration: none; font-weight: 600">View Project</a>
